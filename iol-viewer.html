@@ -89,7 +89,7 @@ const lenses=LENSES.map(L=>{const parts=parse(L.glb),turn=new T.Group(),body=new
 // ---------- state ----------
 const X=new T.Vector3(1,0,0),Y=new T.Vector3(0,1,0),Z=new T.Vector3(0,0,1),qa=(a,d)=>new T.Quaternion().setFromAxisAngle(a,d*Math.PI/180);
 const VIEWS={front:qa(X,90),back:qa(Y,180).multiply(qa(X,90)),side:qa(X,8),tilt:qa(X,38).multiply(qa(Y,-24))};
-const S={mode:0,q:VIEWS.tilt.clone(),to:null,spin:null,zoom:.35,cut:false,lab:false,des:false};{const k=new URLSearchParams(location.search).get('lens'),i=LENSES.findIndex(x=>x.key===k);if(i>=0)S.mode=i;} let W=1,H=1,need=true;
+const S={mode:0,q:VIEWS.tilt.clone(),to:null,spin:null,zoom:.35,cut:false,lab:false,des:false};{const u=new URLSearchParams(location.search),v=u.get('view'),sp={long:'x',short:'z',optical:'y',x:'x',y:'y',z:'z'}[u.get('spin')];if(VIEWS[v])S.q=VIEWS[v].clone();if(sp)S.spin=sp;if(u.get('labels')==='1')S.lab=true;}{const k=new URLSearchParams(location.search).get('lens'),i=LENSES.findIndex(x=>x.key===k);if(i>=0)S.mode=i;} let W=1,H=1,need=true;
 const zoomK=()=>Math.pow(9,S.zoom)/Math.pow(9,.35), shown=()=>S.mode==='both'?lenses:[lenses[S.mode]];
 function layout(){W=stage.clientWidth;H=stage.clientHeight;renderer.setSize(W,H,false);cam.aspect=W/H;const both=S.mode==='both',wide=W/H>1.7;
   lenses.forEach((l,i)=>{l.turn.visible=both||i===S.mode;const s=i-(lenses.length-1)/2;l.turn.position.set(both&&wide?s*14.6:0,both&&!wide?-s*9.2:0,0)});
