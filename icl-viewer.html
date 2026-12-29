@@ -129,7 +129,7 @@ $('zoom').oninput=e=>setZoom(e.target.value/100);$('cut').onclick=()=>{S.cut=!S.
 
 let last=0;const still=matchMedia('(prefers-reduced-motion:reduce)');
 function frame(t){requestAnimationFrame(frame);const raw=(t-last)/1000,dt=Math.min(.05,raw);last=t;
-  if(S.spin){S.q.multiply(new T.Quaternion().setFromAxisAngle({x:X,y:Y,z:Z}[S.spin],dt*.6)).normalize();need=true}
+  if(S.spin){S.q.multiply(new T.Quaternion().setFromAxisAngle({x:X,y:Y,z:Z}[S.spin],dt*(S.spin==='y'?-.6:.6))).normalize();need=true}
   if(S.to){if(still.matches)S.q.copy(S.to);else S.q.slerp(S.to,1-Math.exp(-raw*7));if(S.q.angleTo(S.to)<.002){S.q.copy(S.to);S.to=null}need=true}
   if(!need)return;need=false;const k=zoomK();world.scale.setScalar(k);lenses.forEach(l=>l.turn.quaternion.copy(S.q));world.updateMatrixWorld(true);renderer.render(scene,cam);place();
   const px=H/(2*Math.tan(cam.fov*Math.PI/360)*cam.position.z)*k,mm=[5,2,1,.5,.2].find(m=>m*px<100)||.1;$('bar').firstElementChild.textContent=mm+' mm';$('bar').lastElementChild.style.width=mm*px+'px'}
