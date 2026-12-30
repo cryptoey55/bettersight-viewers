@@ -131,5 +131,7 @@
   launch.addEventListener("click", open);
   panel.querySelector(".bsc-x").addEventListener("click", close);
   panel.addEventListener("keydown", function (e) { if (e.key === "Escape") close(); });
+  function badge() { var b = document.querySelector(".w-webflow-badge"); var off = b && b.offsetParent !== null ? "64px" : ""; launch.style.bottom = off; }
+  setTimeout(badge, 800); setTimeout(badge, 2500);
   window.BSChatOpen = open;
 })();
