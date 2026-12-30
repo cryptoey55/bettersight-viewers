@@ -112,7 +112,7 @@
       wait.innerHTML = md(text); msgs.push({ role: "assistant", content: text }); save();
       busy = false; send.disabled = false; log.scrollTop = log.scrollHeight; input.focus();
     };
-    if (!RELAY) { done(fail); return; }
+    if (!RELAY) { setTimeout(function () { done("Thanks for your question. The assistant is still being set up and will be answering questions very soon.\n\nIn the meantime, you can [book a free 15-minute call](" + BOOK + ") with Mr Rehman, or [request a call back](/#book)."); }, 600); return; }
     var ctl = window.AbortController ? new AbortController() : null;
     var timer = setTimeout(function () { if (ctl) ctl.abort(); }, 30000);
     fetch(RELAY, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ messages: msgs.slice(-16) }), signal: ctl ? ctl.signal : undefined })
