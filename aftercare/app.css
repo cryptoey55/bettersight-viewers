@@ -1,0 +1,54 @@
+
+:root{color-scheme:light;--bg:#FAF8F4;--card:#fff;--ink:#16263A;--soft:#4A5868;--navy:#12304D;--sky:#DCE5EB;--line:#E3DED5;--acc:#1F6FA8;--bright:#4CB9E6;--ok:#1a8a5a;--red:#c62828}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.15;margin:0;font-family:Newsreader,Georgia,serif;font-weight:600}h2{font-size:22px}h3{font-size:17px}
+button,input,select{font:inherit;font-size:16px}
+button,a.btn{cursor:pointer;border:0;border-radius:99px;min-height:44px;padding:10px 20px;background:var(--navy);color:#fff;font-weight:600;display:inline-flex;align-items:center;justify-content:center;text-decoration:none;text-align:center}
+button:disabled{opacity:.45}
+button.alt,a.btn.alt{background:var(--sky);color:var(--ink)}button.link{background:none;color:var(--acc);padding:6px 0;min-height:0}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+a{color:var(--acc)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+
+header{background:#fff;border-bottom:1px solid var(--line);padding:14px 16px 20px}
+header .top{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header img{height:34px;width:auto;display:block}
+#chg{background:var(--sky);color:var(--ink);min-height:36px;padding:6px 14px;font-size:14px}
+header .in,main{max-width:640px;margin:0 auto}
+.brand{font-size:14px;color:var(--soft);margin-top:8px;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.bc{font-size:26px;line-height:1;letter-spacing:-.5px}.bc b{color:#0098E0;font-weight:700}.bc i{font-style:normal;color:#444;font-weight:300}
+.test{background:#ffe9a8;color:#4a3800;font-size:14px;padding:6px 16px;text-align:center}
+#hero{margin-top:14px}#hero h1{font-size:36px;color:var(--navy)}#hero p{margin:6px 0 0;color:var(--soft)}
+nav{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--line);display:flex;justify-content:center}
+nav button{flex:1;max-width:160px;white-space:nowrap;padding:10px 6px;background:none;color:var(--soft);border-radius:0;border-bottom:3px solid transparent}
+nav button[aria-current=true]{color:var(--ink);border-bottom-color:var(--acc)}
+main{padding:16px 16px 60px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;margin:0 0 14px}
+.muted{color:var(--soft)}.small{font-size:14px}
+label{display:block;font-weight:600;margin:14px 0 6px}
+select,input{width:100%;min-height:44px;padding:8px 12px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink)}
+.row{display:flex;gap:10px;flex-wrap:wrap}.row>*{flex:1 1 140px}
+.choice{display:grid;gap:8px}.choice button{text-align:left;background:var(--sky);color:var(--ink);font-weight:500}
+.choice button{border-radius:14px;display:flex;align-items:center;justify-content:flex-start}
+.ico{width:28px;height:28px;flex:none;margin-right:12px;color:var(--navy)}.choice button[aria-pressed=true] .ico{color:#fff}
+.hico{display:inline-flex;align-items:center;gap:8px}.hico .ico{width:22px;height:22px;margin:0}.choice button[aria-pressed=true]{background:var(--navy);color:#fff}
+.warn{color:var(--red);font-weight:700}
+.tag{display:inline-block;font-size:13px;padding:2px 8px;border-radius:99px;background:var(--sky);margin-left:4px}
+
+
+.slot{display:grid;grid-template-columns:64px 1fr;gap:12px;padding:12px 0;border-top:1px solid var(--line)}
+.slot:first-of-type{border-top:0}
+.slot time{font-weight:800;font-size:19px}
+.dose{display:flex;align-items:center;gap:10px;justify-content:space-between;padding:4px 0}
+.dose b{display:block}.dose span{font-size:14px;color:var(--soft)}
+.tick{min-width:44px;width:44px;height:44px;padding:0;border-radius:50%;background:var(--sky);color:var(--ink);font-size:20px}
+.tick[aria-pressed=true]{background:var(--ok);color:#fff}
+.late time{color:var(--red)}
+.gap{font-size:13px;color:var(--soft);margin-top:2px}
+.daybar{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:12px}
+.daybar button{min-width:44px;padding:0 12px}
+.big{font-size:40px;font-weight:800;line-height:1}
+.bar{height:10px;border-radius:99px;background:var(--sky);overflow:hidden;margin-top:10px}.bar i{display:block;height:100%;background:var(--acc)}
+.redbox{border-color:var(--red)}
