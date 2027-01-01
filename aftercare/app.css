@@ -14,16 +14,16 @@ a{color:var(--acc)}
 
 
 header{background:#fff;border-bottom:1px solid var(--line);padding:14px 16px 20px}
-header .top{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header .top{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+header .top .bc{border-left:1px solid var(--line);padding-left:14px;font-size:24px}
 header img{height:34px;width:auto;display:block}
-#chg{background:var(--sky);color:var(--ink);min-height:36px;padding:6px 14px;font-size:14px}
 header .in,main{max-width:640px;margin:0 auto}
-.brand{font-size:14px;color:var(--soft);margin-top:8px;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.brand{font-size:14px;color:var(--soft);margin-top:8px}
 .bc{font-size:26px;line-height:1;letter-spacing:-.5px}.bc b{color:#0098E0;font-weight:700}.bc i{font-style:normal;color:#444;font-weight:300}
 .test{background:#ffe9a8;color:#4a3800;font-size:14px;padding:6px 16px;text-align:center}
 #hero{margin-top:14px}#hero h1{font-size:36px;color:var(--navy)}#hero p{margin:6px 0 0;color:var(--soft)}
 nav{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--line);display:flex;justify-content:center}
-nav button{flex:1;max-width:160px;white-space:nowrap;padding:10px 6px;background:none;color:var(--soft);border-radius:0;border-bottom:3px solid transparent}
+nav button{flex:1 1 auto;min-width:0;max-width:150px;white-space:nowrap;padding:10px 2px;font-size:14.5px;background:none;color:var(--soft);border-radius:0;border-bottom:3px solid transparent}
 nav button[aria-current=true]{color:var(--ink);border-bottom-color:var(--acc)}
 main{padding:16px 16px 60px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;margin:0 0 14px}
@@ -36,6 +36,7 @@ select,input{width:100%;min-height:44px;padding:8px 12px;border:1px solid var(--
 .ico{width:28px;height:28px;flex:none;margin-right:12px;color:var(--navy)}.choice button[aria-pressed=true] .ico{color:#fff}
 .hico{display:inline-flex;align-items:center;gap:8px}.hico .ico{width:22px;height:22px;margin:0}.choice button[aria-pressed=true]{background:var(--navy);color:#fff}
 .warn{color:var(--red);font-weight:700}
+.ask{position:fixed;inset:0;z-index:20;background:rgba(18,48,77,.45);display:flex;align-items:center;justify-content:center;padding:20px}.ask .card{max-width:420px;margin:0;box-shadow:0 10px 40px rgba(0,0,0,.2)}.ask h3{margin-top:0}.ask p{margin:12px 0 0}
 .tag{display:inline-block;font-size:13px;padding:2px 8px;border-radius:99px;background:var(--sky);margin-left:4px}
 
 
