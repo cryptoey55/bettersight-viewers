@@ -410,3 +410,5 @@ const start=d=>{if(d&&d.setup&&!S.setup)S=Object.assign(S,d);render()};
 window.claude?.hot?.ready?window.claude.hot.ready(start):start();
 setInterval(()=>{if(S.setup&&S.view==='today')hero(build())},60000);
 }
+
+(function(){try{const w=document.createElement('div');w.className='desk';w.innerHTML='<img src="https://cryptoey55.github.io/bettersight-viewers/aftercare/qr-aftercare.png" alt="QR code for bettersight.co.uk/aftercare"><div><b>BetterCare works best on your phone.</b><p>Scan this code with your phone camera, or type bettersight.co.uk/aftercare into your phone\'s browser. Then add it to your home screen, and your plan stays saved on that phone.</p></div>';const m=document.getElementById('main');m.parentNode.insertBefore(w,m)}catch(e){}})();

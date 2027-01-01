@@ -10,6 +10,7 @@ button.alt,a.btn.alt{background:var(--sky);color:var(--ink)}button.link{backgrou
 button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
 a{color:var(--acc)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.desk{display:none}@media (min-width:760px) and (hover:hover){.desk{display:flex;gap:18px;align-items:center;max-width:640px;margin:16px auto 0;background:#fff;border:1px solid var(--line);border-radius:18px;padding:14px 18px}.desk img{width:96px;height:96px;flex:none}.desk p{margin:4px 0 0;color:var(--soft);font-size:15px}}
 
 
 header{background:#fff;border-bottom:1px solid var(--line);padding:14px 16px 20px}
